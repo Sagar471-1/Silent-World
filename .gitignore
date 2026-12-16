@@ -1,0 +1,29 @@
+# Allowlist-only .gitignore for Silent World public showcase repository.
+# Everything is ignored by default so Unity scenes, assets, audio, project settings,
+# library caches, and playable builds are never uploaded.
+*
+
+# Root showcase & documentation files
+!.gitignore
+!README.md
+!CREDITS.md
+!LICENSE
+!SilentWorld_Cover.jpg
+
+# Showcase media (cover images & preview videos)
+!CrazyGames_Covers/
+!CrazyGames_Covers/**
+
+# Selected source code & shader folders only
+!Assets/
+!Assets/Scripts/
+!Assets/Scripts/**
+!Assets/Shaders/
+!Assets/Shaders/**
+!Assets/SonarFx/
+!Assets/SonarFx/**
+
+# Keep allowed folders clean of Unity .meta files and OS clutter
+*.meta
+.DS_Store
+Thumbs.db
